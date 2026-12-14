@@ -2,7 +2,7 @@
 
 把 Logo、卡通图案和插画变成零件中可编辑的二维草图。选择基准面或平面模型面，导入图片，调整轮廓并指定宽度，即可生成样条曲线或折线，再用 SOLIDWORKS 做凸台拉伸或拉伸切除。整个过程无需 DXF 中转。
 
-**[下载 v0.1.1 安装包（Windows x64）](https://github.com/laolaochen666/Image2Sketch/releases/download/v0.1.1/Image2Sketch-v0.1.1-win-x64.zip)** · [全部版本](https://github.com/laolaochen666/Image2Sketch/releases) · [反馈问题](https://github.com/laolaochen666/Image2Sketch/issues)
+**[下载 v0.1.1 安装包（Windows x64）](https://github.com/laolaochen666/Image2Sketch/releases/download/v0.1.1/Image2Sketch-v0.1.1-win-x64-Apache-2.0.zip)** · [全部版本](https://github.com/laolaochen666/Image2Sketch/releases) · [反馈问题](https://github.com/laolaochen666/Image2Sketch/issues)
 
 | 示例 PNG | 识别预览，绿色为轮廓 |
 | :---: | :---: |
@@ -21,7 +21,7 @@
 
 适用于 Windows 11 x64、SOLIDWORKS 2024 SP5 x64、.NET Framework 4.8 或更高的 4.x 运行时。安装预编译版无需 Visual Studio。需要本机具备 SOLIDWORKS API Interop 组件以及管理员权限。
 
-1. 从上方下载 **Image2Sketch-v0.1.1-win-x64.zip**，不要选 GitHub 自动生成的 Source code。核对发布页 SHA256 后完整解压，例如解压到 `C:\Temp\Image2Sketch`。目录内应直接包含 `bin` 和 `installer`。
+1. 从上方下载 **Image2Sketch-v0.1.1-win-x64-Apache-2.0.zip**，不要选 GitHub 自动生成的 Source code。核对发布页 SHA256 后完整解压，例如解压到 `C:\Temp\Image2Sketch`。目录内应直接包含 `bin` 和 `installer`。
 2. 保存工作并退出所有 SOLIDWORKS 窗口。若已安装旧版，先按下方说明卸载。
 3. 以管理员身份打开 **64 位 Windows PowerShell**，切换到解压目录。先检查依赖，通过后再执行安装。
 
@@ -92,5 +92,9 @@ dotnet msbuild Image2Sketch.sln /restore /p:Configuration=Release /p:Platform=x6
 | ContourProcessor.cs | 前景分离、轮廓与孔洞提取 |
 | CurveFit.cs | 边缘平滑、尖角分段和重采样 |
 | SketchWriter.cs | 单位换算及草图实体写入 |
+
+## 开源许可
+
+Image2Sketch 的项目代码采用 [Apache License 2.0](LICENSE)。第三方组件保留各自的许可条款。SOLIDWORKS 及其 API Interop 程序集不在本项目的授权范围内。
 
 第三方组件包括 [OpenCvSharp](https://github.com/shimat/opencvsharp)、[OpenCV](https://github.com/opencv/opencv) 和 Microsoft .NET 库。安装包的 `licenses` 目录包含相应许可文本及声明。
